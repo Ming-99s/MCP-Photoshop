@@ -1,0 +1,13 @@
+{
+  "name": "BookMeBus",
+  "colors": { "sky": "#00C6FF", "sea": "#0096B4", "accent": "#FF6B2B", "dark": "#0B2C4D", "white": "#FFFFFF" },
+  "fonts": { "khmer": "KhBaphnom01FirstFont", "body": "KantumruyPro-Bold", "english": "AvantGardeLT-Bold" },
+  "logo": {
+    "onDarkOrPhoto": "/Users/Ming/PSD/MCP/assets/logos/bookmebus-logo-white-text.png",
+    "onWhiteCard": "/Users/Ming/PSD/MCP/assets/logos/bookmebus-logo-dark-text-on-white.png"
+  },
+  "logoRule": "Bottom left on a white rounded card (partner logo beside it, thin grey divider), or top left without a card. At least 70 px from the edges, never stretched, recoloured or redrawn. Name the layer 'logo'",
+  "houseStyle": "See read_playbook index and list_templates",
+  "contacts": "",
+  "tone": "friendly, clear, travel"
+}

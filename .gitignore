@@ -1,0 +1,4 @@
+node_modules/
+# Too large for GitHub (100 MB limit) and contains partner artwork: back up elsewhere
+*.psd
+.DS_Store
